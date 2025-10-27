@@ -1,14 +1,16 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import { BrowserRouter as Router } from 'react-router-dom';
+import { AuthProvider } from './context/AuthContext';
+import AppRoutes from './routes/AppRoutes';
+import './App.css';
 
-
+function App() {
   return (
-    <>
-      <h1>Smart Campus Ecosystem</h1>
-      <p>Welcome to the Smart Campus Ecosystem application!</p>
-    </>
-  )
+    <Router>
+      <AuthProvider>
+        <AppRoutes />
+      </AuthProvider>
+    </Router>
+  );
+}
 
-export default App
+export default App;
