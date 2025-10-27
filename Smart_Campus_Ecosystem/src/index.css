@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global Font Size Reduction - Decrease all text sizes across the app */
+:root {
+  font-size: 14px;
+}
+
+/* Reduce heading sizes */
+h1 { font-size: 24px; line-height: 32px; }
+h2 { font-size: 20px; line-height: 28px; }
+h3 { font-size: 16px; line-height: 24px; }
+h4, h5, h6 { font-size: 14px; line-height: 20px; }
+
+/* Reduce body text */
+body, p, span, div { font-size: 14px; }
+small { font-size: 11px; }
+
+/* Custom Components */
+@layer components {
+  .btn-base {
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 200ms;
+  }
+
+  .btn-primary {
+    background-color: rgb(37, 99, 235);
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background-color: rgb(29, 78, 216);
+  }
+
+  .btn-secondary {
+    background-color: rgb(229, 231, 235);
+    color: rgb(55, 65, 81);
+  }
+
+  .btn-secondary:hover {
+    background-color: rgb(209, 213, 219);
+  }
+
+  .card-base {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    transition: box-shadow 200ms;
+  }
+
+  .card-base:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+  }
+
+  .input-base {
+    width: 100%;
+    padding: 8px 16px;
+    border: 1px solid rgb(209, 213, 219);
+    border-radius: 8px;
+  }
+
+  .input-base:focus {
+    outline: none;
+    border: 1px solid rgb(59, 130, 246);
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+  }
+}
